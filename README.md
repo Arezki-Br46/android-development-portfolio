@@ -7,6 +7,7 @@ I am an undergraduate student in Computer Science and Automation. This repositor
 | Project | Description | Status |
 
 | TP12 - Using Sensors | Android application using device sensors, compass and shake detection. | Completed |
+
 | TP01 - TP09 | More practical projects will be added soon. | In progress |
 
 ## Technologies
